@@ -6,7 +6,7 @@
       "name": "18s",
       "devDependencies": {
         "@3-/mdt": "^0.1.5",
-        "@3-/write": "^0.0.2",
+        "@3-/write": "^0.1.2",
       },
     },
   },
@@ -17,7 +17,7 @@
 
     "@3-/walk": ["@3-/walk@0.0.1", "", {}, "sha512-YIhBR+fAei413SfXY1m3z8SIg8zi4qFRPLEh2a9o2uVUZRUXTvC+QqolZhCuPOXYUb2jcby0qTAGb6IfbptFjQ=="],
 
-    "@3-/write": ["@3-/write@0.0.2", "", {}, "sha512-eFLP3Vsh66Xhw4hYsiYUOBaH/Gciu1DNfWeJTN9MO/yNZB6cg1LvtnxNF9nwOoAzT4oaCLmT0jjFe5J96//Zew=="],
+    "@3-/write": ["@3-/write@0.1.2", "", {}, "sha512-JpyUJqefKlpP5jwNKI6CWimBQYOzhCCn0c3fLPQ3hR5hBZ7n83qF81LVrbZliBhK0raPrasL2n+pvlnElBMLXA=="],
 
     "@babel/helper-string-parser": ["@babel/helper-string-parser@7.27.1", "", {}, "sha512-qMlSxKbpRlAridDExk92nSobyDdpPijUq2DW6oDnUqd0iOGxmQjyqhMIihI9+zv4LPyZdRje2cavWPbCbWm3eA=="],
 

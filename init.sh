@@ -9,8 +9,7 @@ if [ ! -d "gen" ]; then
   REPO_URL=$(git remote get-url origin)
   GEN_URL="${REPO_URL%.git}.gen.git"
   git clone --depth=1 "$GEN_URL" gen
-  cd gen
-  git lfs pull
+  (cd gen && git lfs pull)
 fi
 
 mkdir -p otf

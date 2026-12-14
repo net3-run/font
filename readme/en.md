@@ -33,7 +33,7 @@ Online Preview: [https://webc-zh.pages.dev](https://webc-zh.pages.dev)
 │   ├── t.css            # Source Han Sans SC Font-face mappings
 │   ├── c.css            # JetBrains Mono Font-face mappings
 │   ├── m.css            # Custom font m mappings
-│   └── _.css            # Merged Font-face mappings for all fonts (including t, c, and math font m)
+│   └── _.css            # Merged Font-face mappings for body and code fonts (t and c)
 ├── readme/              # Project documentation
 │   ├── en.md            # English README
 │   └── zh.md            # Chinese README
@@ -79,7 +79,7 @@ npm install 18s
 Import the required CSS file in web components or application entries:
 
 ```javascript
-// Import all fonts at once (merged CSS, including t, c, and math font m)
+// Import body and code fonts at once (merged CSS, including t and c)
 import '18s/_.css';
 
 // Or import individual fonts as needed
@@ -89,7 +89,7 @@ import '18s/t.css';
 // Import JetBrains Mono
 import '18s/c.css';
 
-// Import custom font m
+// Import standalone math font m on demand
 import '18s/m.css';
 ```
 
@@ -112,7 +112,7 @@ math {
 ### Publishing Math Font
 
 1. The source font file is located at `otf/latinmodern-math.otf` in the project root.
-2. Run `./gen.sh` in the `gen/` directory. The build system will compress this font file into WOFF2 format under `woff2/` (using content-addressed hashing) and generate `woff2/m.css` mapped to font family `m`.
+2. Run `./gen.sh` in the `gen/` directory. The build system will compress this font file into WOFF2 format under `woff2/` (using content-addressed hashing) and generate standalone `woff2/m.css` mapped to font family `m` (excluded from `woff2/_.css`).
 
 ## History & Background
 

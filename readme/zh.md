@@ -33,7 +33,7 @@ WebC 是面向 AI 辅助开发的 Web Components 组件库。本包为 WebC 提�
 │   ├── t.css            # 思源黑体字体映射表
 │   ├── c.css            # JetBrains Mono 字体映射表
 │   ├── m.css            # 自定义字体 m 的映射表
-│   └── _.css            # 合并所有字体的映射表（包含 t、c 与数学字体 m）
+│   └── _.css            # 合并所有正文字体的映射表（包含 t、c）
 ├── readme/              # 文档目录
 │   ├── en.md            # 英文文档
 │   └── zh.md            # 中文文档
@@ -79,7 +79,7 @@ npm install 18s
 在 Web 组件或应用入口中引入 CSS 文件：
 
 ```javascript
-// 一次性引入所有字体（合并后的 CSS，包含 t、c 与数学字体 m）
+// 一次性引入正文字体（合并后的 CSS，包含 t 与 c）
 import '18s/_.css';
 
 // 或者按需引入单个字体
@@ -89,7 +89,7 @@ import '18s/t.css';
 // 引入 JetBrains Mono
 import '18s/c.css';
 
-// 引入自定义字体 m
+// 按需单独引入数学字体 m
 import '18s/m.css';
 ```
 
@@ -112,7 +112,7 @@ math {
 ### 发布数学字体
 
 1. 字体源文件为项目根目录下的 `otf/latinmodern-math.otf`。
-2. 在 `gen/` 目录运行构建命令 `./gen.sh`，构建系统会自动将其压缩为 WOFF2 并保存到 `woff2/` 下（通过内容寻址哈希命名），同时生成映射到字体族 `m` 的 `woff2/m.css`。
+2. 在 `gen/` 目录运行构建命令 `./gen.sh`，构建系统会自动将其压缩为 WOFF2 并保存到 `woff2/` 下（通过内容寻址哈希命名），同时生成独立映射到字体族 `m` 的 `woff2/m.css`（不会混入 `woff2/_.css`）。
 
 ## 历史背景
 
